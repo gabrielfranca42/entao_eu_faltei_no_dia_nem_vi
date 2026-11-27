@@ -40,3 +40,4 @@ Sim, o modelo ajudaria a acompanhar visualmente a evolução das áreas amarelad
 **Por que, no primeiro problema, uma caixa ao redor do objeto pode ser suficiente, enquanto, no segundo, é útil marcar o contorno da área danificada?**
 
 No primeiro problema (lixo no pátio), o objetivo é apenas **localizar e contar** onde estão as garrafas e latas; uma caixa delimitadora (*bounding box*) já informa a posição e a classe do objeto de forma rápida e suficiente. Já no segundo problema (folhas danificadas), a equipe precisa **acompanhar quanto de cada folha está afetado** — como as manchas têm formatos irregulares, uma caixa retangular incluiria muita área saudável ao redor, enquanto o polígono de segmentação acompanha o contorno exato da lesão e permite medir a área afetada com precisão.
+

@@ -48,3 +48,4 @@ gerar_atividade2("atividade2_segmentada_1.jpg", deslocamento=0)
 gerar_atividade2("atividade2_segmentada_2.jpg", deslocamento=25)
 
 print("Imagens de entrega geradas em entregas/")
+
